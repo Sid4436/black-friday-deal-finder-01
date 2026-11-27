@@ -1,0 +1,155 @@
+// Where each price was read. `read` is when our agent read the page (UTC, Black Friday 2026);
+// `dated` is the date the page itself carries for its prices. Every deal points at one of these.
+
+export const sources = {
+  m9to5: {
+    name: '9to5Mac, Black Friday Apple deals',
+    url: 'https://9to5mac.com/2026/11/25/black-friday-deals-proled-macbook-airpods-ipad-mini/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 25 (Amazon Day 7)',
+  },
+  bee: {
+    name: 'BeeBulletin, best Black Friday prices by store',
+    url: 'https://beebulletin.com/black-friday-sale-dates-by-store/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Best Buy re-checked Nov 27',
+  },
+  bz: {
+    name: 'Benzinga via TradingView, Black Friday tech deals',
+    url: 'https://www.tradingview.com/news/benzinga:4abf2922c094b:0-black-friday-2026-tech-deals-airpods-pro-3-for-149-65-inch-tvs-for-228-and-laptops-under-450-at-major-retailers/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 27, 05:34 UTC',
+  },
+  qs: {
+    name: 'QuantoSei, on Yahoo’s Black Friday roundup',
+    url: 'https://news.quantosei.com/2026/11/23/early-black-friday-deals-top-discounts-before-nov-27/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 22–23',
+  },
+  tr: {
+    name: 'TechRadar, Black Friday live blog',
+    url: 'https://www.techradar.com/live/news/black-friday-sales-us-22-november-2026',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 23',
+  },
+  psk: {
+    name: 'Popular Science, Amazon kitchen deals',
+    url: 'https://www.popsci.com/gear/amazon-kitchen-black-friday-deals-2026/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 19',
+  },
+  psa: {
+    name: 'Popular Science, 200+ Amazon Black Friday deals',
+    url: 'https://www.popsci.com/gear/amazon-black-friday-deals-2026/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 24',
+  },
+  aisle: {
+    name: 'AislePrompt, kitchen picks at today’s Amazon price',
+    url: 'https://aisleprompt.com/blog/black-friday-kitchen-deals-2026',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 27, 10:09 UTC',
+  },
+  gadk: {
+    name: 'The Gadgeteer, 14 Black Friday kitchen deals',
+    url: 'https://the-gadgeteer.com/2026/11/13/14-early-black-friday-kitchen-deals-worth-your-counter-space/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 19',
+  },
+  bricks: {
+    name: 'BricksValue, LEGO Black Friday price tracker',
+    url: 'https://bricksvalue.com/lego-black-friday',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 27, 13:16 UTC',
+  },
+  cq: {
+    name: 'Consumer Queen, LEGO Black Friday deals',
+    url: 'https://consumerqueen.com/saving-money-2/shop-online/lego-black-friday-deals',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 23',
+  },
+  swf: {
+    name: 'StarWars-Fans, LEGO Star Wars Black Friday table',
+    url: 'https://starwars-fans.com/2026/11/lego-star-wars-black-friday-deals/',
+    read: '2026-11-27T13:29:00Z',
+    dated: 'Nov 25',
+  },
+  gadtv: {
+    name: 'The Gadgeteer, Black Friday OLED TV deals',
+    url: 'https://the-gadgeteer.com/2026/11/20/black-friday-oled-tv-deals/',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 20',
+  },
+  beast: {
+    name: 'BeastCompare, TV prices vs 3-month Keepa average',
+    url: 'https://www.beastcompare.com/deals/black-friday-tv-deals',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 15',
+  },
+  ifx: {
+    name: 'Interfiction, Amazon smart TV deals',
+    url: 'https://interfiction.net/you-can-save-more-than-1-300-on-a-smart-tv-with-these-early-black-friday-deals-1439910.html',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 17',
+  },
+  poly: {
+    name: 'Polygon, 10 best Black Friday gaming deals',
+    url: 'https://www.polygon.com/best-black-friday-2026-gaming-deals/',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 27, 12:18 UTC',
+  },
+  fc: {
+    name: 'FullCleared, Black Friday gaming deals',
+    url: 'https://fullcleared.com/deals/the-best-black-friday-2026-gaming-deals/',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 25',
+  },
+  koupon: {
+    name: 'Koupon, Walmart Black Friday vacuum deals',
+    url: 'https://www.koupon.ai/articles/deal-news/walmart-black-friday-vacuum-deals-november-1-2026',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 23',
+  },
+  vwiz: {
+    name: 'VacuWiz, vacuum prices vs 90-day average',
+    url: 'https://www.vacuwiz.com/reviews/black-friday-cyber-monday-vacuums',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 27',
+  },
+  pfs: {
+    name: 'Passion for Savings, Target Black Friday ad',
+    url: 'https://www.passionforsavings.com/weekly-ad/target-black-friday-ad/',
+    read: '2026-11-27T13:30:00Z',
+    dated: 'Nov 23',
+  },
+  dn: {
+    name: 'dealnews, REI / Dick’s / Nike Black Friday deals',
+    url: 'https://www.dealnews.com/On-Past-Season-Holiday-Deals-at-REI-Up-to-40-off-free-shipping-w-60/22434311.html',
+    read: '2026-11-27T13:31:00Z',
+    dated: 'Nov 26–27',
+  },
+  cnnb: {
+    name: 'CNN Underscored, Black Friday beauty deals',
+    url: 'https://www.cnn.com/cnn-underscored/deals/black-friday-beauty-deals-2026-11-27?cid=external-feeds_iluminar_meta',
+    read: '2026-11-27T13:31:00Z',
+    dated: 'Nov 27',
+  },
+  glow: {
+    name: 'Glow Therapy, beauty deals checked daily',
+    url: 'https://glowtherapy.com/blogs/glow-tested/black-friday-beauty-deals-wed-buy-at-full-price',
+    read: '2026-11-27T13:31:00Z',
+    dated: 'Nov 24–25',
+  },
+  shef: {
+    name: 'SheFinds, Black Friday beauty and wellness deals',
+    url: 'https://www.shefinds.com/the-black-friday-beauty-and-wellness-deals-worth-adding-to-your-cart-this-year/',
+    read: '2026-11-27T13:31:00Z',
+    dated: 'Nov 25',
+  },
+  bf: {
+    name: 'BuzzFeed, Black Friday beauty deals',
+    url: 'https://www.buzzfeed.com/diviniatarin/best-black-friday-beauty-deals-2026?origin=arbfbamzcw',
+    read: '2026-11-27T13:31:00Z',
+    dated: 'Nov 24',
+  },
+};
